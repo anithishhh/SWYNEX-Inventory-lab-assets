@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,3 assets; event counts total 24; exit 0,3 assets; event counts total 24; exit 0,pass,T01.log
+T02,Missing or empty input,Rejected (no records); no output file,REJECTED: empty-data.csv: no records; exit 1; output file created: False,pass,T02.log
+T03,Constraint violation: unsupplied asset,Rejected (LAB-99); no output file,REJECTED: assets not in supplied data: ['LAB-99']; exit 1; output file created: False,pass,T03.log
